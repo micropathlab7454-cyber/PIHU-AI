@@ -1,0 +1,6 @@
+{
+  "name": "Pihu",
+  "description": "Pihu is a futuristic, Jarvis-like personal AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
